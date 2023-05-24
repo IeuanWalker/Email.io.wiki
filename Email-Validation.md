@@ -5,7 +5,7 @@ Valid email address consist of two parts: a local part (i.e. username) and a dom
 Local part may be maximum 64 characters long and can consist of:
 * uppercase and lowercase Latin letters A to Z a to z
 * digits  to 9
-* special characters !#$%&'*+-/=?^_`{|}~
+* special characters !#$%&'*+-/=?^_`{|}~.
 * dot . , however it should not be at the beginning or the end of local part and it should not be next to another dot
 
 Domain can consist of -
