@@ -1,6 +1,8 @@
-https://www.usebouncer.com/how-to-verify-email-addresses/
-
 Valid email address consist of two parts: a local part (i.e. username) and a domain, separated by a “@” character and follows following format local_part@domain.
+
+You can find the validation logic here - https://github.com/IeuanWalker/Email.io/blob/master/Scr/Domain/Utilities/EmailAddressUtil.cs 
+
+And you can find all the tests ran here - https://github.com/IeuanWalker/Email.io/blob/master/Tests/UnitTests/Domain/Utilities/EmailAddressUtil_Test.cs
 
 ## Local part
 * Max 64 characters
