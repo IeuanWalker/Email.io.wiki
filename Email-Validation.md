@@ -15,6 +15,7 @@ And you can find all the tests ran here - https://github.com/IeuanWalker/Email.i
    * Regex used to check `@"\.{2,}"`
 
 ## Domain part
+* Max 255 characters
 * uppercase and lowercase Latin letters A to Z a to z
 * digits 0 to 9
 * hyphen - , however it should not be at the beginning or the end of the domain part
