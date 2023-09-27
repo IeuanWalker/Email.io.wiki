@@ -6,7 +6,7 @@ And you can find all the tests ran here - https://github.com/IeuanWalker/Email.i
 
 ## Local part
 * Max 64 characters
-* Characters allow _(regex used to check - ``` @"^[A-Za-z0-9!#$%&'*+\-/=?^_`{|}~.]+$ ```)_ -
+* Characters allowed _(regex used to check - ``` @"^[A-Za-z0-9!#$%&'*+\-/=?^_`{|}~.]+$ ```)_ -
    * uppercase and lowercase Latin letters A to Z a to z
    * digits 0 to 9
    * special characters !#$%&'*+-/=?^_`{|}~.
